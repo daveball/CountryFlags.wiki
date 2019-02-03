@@ -5,11 +5,8 @@ Add the following   XML to the build.xml file in the root of your project. it sh
 <!--  the data directory should relate to where your data directory is located -->
 
     <property name="src.dir"   value="src"/> 
-    
-     <property name="data.dir"   value="${src.dir}/data"/>
-     
-     
- <property name="dist.dir" value="dist"/> 
+    <property name="data.dir"   value="${src.dir}/data"/>
+    <property name="dist.dir" value="dist"/> 
     <property name="data.dist.dir" value="${dist.dir}/data"/>
  
 <target name="-post-clean">
@@ -17,5 +14,5 @@ Add the following   XML to the build.xml file in the root of your project. it sh
    <mkdir dir="${data.dist.dir}"/>
    <copy todir="${data.dist.dir}" >  
     <fileset dir="${data.dir}" includes="**"/>  
-</copy> 
+   </copy> 
 </target>       
