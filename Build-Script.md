@@ -1,7 +1,7 @@
-> You will need to add the following to your build script.
+ You will need to add the following to your build script.
 Add the following   XML to the build.xml file in the root of your project. it should be placed after the line   
 
-> <import file="nbproject/build-impl.xml"/>
+<pre> <import file="nbproject/build-impl.xml"/> </pre>
 
     <property name="src.dir"   value="src"/> 
     <property name="data.dir"   value="${src.dir}/data"/>
