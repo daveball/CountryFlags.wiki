@@ -1,8 +1,7 @@
 You will need to add the following to your build script.
-Add the following   XML to the build.xml file in the root of your project. it should be placed after the line   <import file="nbproject/build-impl.xml"/>
+Add the following   XML to the build.xml file in the root of your project. it should be placed after the line   
 
-<!--  Add the  following    script to your Build.xml  file -->
-<!--  the data directory should relate to where your data directory is located -->
+<import file="nbproject/build-impl.xml"/>
 
     <property name="src.dir"   value="src"/> 
     <property name="data.dir"   value="${src.dir}/data"/>
